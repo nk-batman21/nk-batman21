@@ -13,10 +13,10 @@ Part of team NewKing, a small crew of indie developers who also queue League of 
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/contributions-mobile-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contributions-static.svg">
   <source media="(max-width: 600px)" srcset="./assets/contributions-mobile.svg">
-  <img src="./assets/contributions.svg" alt="129 merged public upstream PRs across 64 repositories; 50 open PRs. Snapshot: 2026-11-07." width="1200">
+  <img src="./assets/contributions.svg" alt="136 merged public upstream PRs across 66 repositories; 42 open PRs. Snapshot: 2026-11-11." width="1200">
 </picture>
 
-<sub>Public PRs to repos not owned by this account. All-time snapshot: <strong>2026-11-07</strong>. Repo count includes merged work.</sub>
+<sub>Public PRs to repos not owned by this account. All-time snapshot: <strong>2026-11-11</strong>. Repo count includes merged work.</sub>
 
 ### Where I contribute most
 
@@ -30,43 +30,43 @@ Part of team NewKing, a small crew of indie developers who also queue League of 
 
 <a href="https://github.com/recharts/recharts/pulls?q=is%3Apr%20is%3Amerged%20author%3Ank-batman21"><picture><source media="(max-width: 600px)" srcset="./assets/top-repo-5-mobile.svg"><img src="./assets/top-repo-5.svg" alt="Rank 4: recharts/recharts, 5 merged PRs. View merged contributions." width="1200"></picture></a>
 
-<sub>Top 5 by merged public upstream PRs as of 2026-11-07. Equal counts share a rank; tied repos are listed alphabetically.</sub>
+<sub>Top 5 by merged public upstream PRs as of 2026-11-11. Equal counts share a rank; tied repos are listed alphabetically.</sub>
 
 ### A few things I've helped improve
 
-<a href="https://github.com/kellyjonbrazil/jc/pull/888">
+<a href="https://github.com/coveragepy/coveragepy/pull/2353">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-jc-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-jc-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-jc-mobile.svg">
-  <img src="./assets/pr-jc.svg" alt="jc #888. Merged. Kept leading, trailing and non-breaking spaces in filenames when parsing du output, instead of stripping them from the JSON." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-coverage.py-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-coverage.py-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-coverage.py-mobile.svg">
+  <img src="./assets/pr-coverage.py.svg" alt="Coverage.py #2353. Merged. Kept every same-named function and class in the JSON report, such as a property getter and setter, named in line order as in LCOV." width="1200">
 </picture>
 </a>
 
-<a href="https://github.com/tashfeenahmed/freellmapi/pull/1643">
+<a href="https://github.com/oapi-codegen/oapi-codegen/pull/2654">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-freellmapi-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-freellmapi-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-freellmapi-mobile.svg">
-  <img src="./assets/pr-freellmapi.svg" alt="FreeLLMAPI #1643. Merged. Made /v1/messages pass stop_sequences on to the upstream model, so agents that rely on stop words stop where they should." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-oapi-codegen-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-oapi-codegen-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-oapi-codegen-mobile.svg">
+  <img src="./assets/pr-oapi-codegen.svg" alt="oapi-codegen #2654. Merged. Skipped null members of nullable integer and number enums, which made code generation fail on a nil enum value." width="1200">
 </picture>
 </a>
 
-<a href="https://github.com/getkin/kin-openapi/pull/1388">
+<a href="https://github.com/gogf/gf/pull/4957">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-kin-openapi-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-kin-openapi-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-kin-openapi-mobile.svg">
-  <img src="./assets/pr-kin-openapi.svg" alt="kin-openapi #1388. Merged. Let openapi3filter accept OpenAPI 3.1 binary data described with contentMediaType when no body decoder is registered for it." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-goframe-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-goframe-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-goframe-mobile.svg">
+  <img src="./assets/pr-goframe.svg" alt="GoFrame #4957. Merged. Made gf gen ctrl pick the api package by import path, so an unrelated v2 import no longer makes it skip new APIs." width="1200">
 </picture>
 </a>
 
-<a href="https://github.com/cytoscape/cytoscape.js/pull/3551">
+<a href="https://github.com/trentm/python-markdown2/pull/760">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-cytoscape.js-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-cytoscape.js-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-cytoscape.js-mobile.svg">
-  <img src="./assets/pr-cytoscape.js.svg" alt="Cytoscape.js #3551. Merged. Fixed eles.remove() skipping elements whose ids are Object.prototype keys such as constructor or toString." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-python-markdown2-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-python-markdown2-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-python-markdown2-mobile.svg">
+  <img src="./assets/pr-python-markdown2.svg" alt="python-markdown2 #760. Merged. Stopped fenced code blocks from ending early at an indented fence inside the code, such as an example in a docstring." width="1200">
 </picture>
 </a>
 
