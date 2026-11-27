@@ -13,10 +13,10 @@ Part of team NewKing, a small crew of indie developers who also queue League of 
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/contributions-mobile-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contributions-static.svg">
   <source media="(max-width: 600px)" srcset="./assets/contributions-mobile.svg">
-  <img src="./assets/contributions.svg" alt="136 merged public upstream PRs across 66 repositories; 42 open PRs. Snapshot: 2026-11-11." width="1200">
+  <img src="./assets/contributions.svg" alt="144 merged public upstream PRs across 72 repositories; 34 open PRs. Snapshot: 2026-11-27." width="1200">
 </picture>
 
-<sub>Public PRs to repos not owned by this account. All-time snapshot: <strong>2026-11-11</strong>. Repo count includes merged work.</sub>
+<sub>Public PRs to repos not owned by this account. All-time snapshot: <strong>2026-11-27</strong>. Repo count includes merged work.</sub>
 
 ### Where I contribute most
 
@@ -30,43 +30,43 @@ Part of team NewKing, a small crew of indie developers who also queue League of 
 
 <a href="https://github.com/recharts/recharts/pulls?q=is%3Apr%20is%3Amerged%20author%3Ank-batman21"><picture><source media="(max-width: 600px)" srcset="./assets/top-repo-5-mobile.svg"><img src="./assets/top-repo-5.svg" alt="Rank 4: recharts/recharts, 5 merged PRs. View merged contributions." width="1200"></picture></a>
 
-<sub>Top 5 by merged public upstream PRs as of 2026-11-11. Equal counts share a rank; tied repos are listed alphabetically.</sub>
+<sub>Top 5 by merged public upstream PRs as of 2026-11-27. Equal counts share a rank; tied repos are listed alphabetically.</sub>
 
 ### A few things I've helped improve
 
-<a href="https://github.com/coveragepy/coveragepy/pull/2353">
+<a href="https://github.com/select2/select2/pull/6476">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-coverage.py-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-coverage.py-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-coverage.py-mobile.svg">
-  <img src="./assets/pr-coverage.py.svg" alt="Coverage.py #2353. Merged. Kept every same-named function and class in the JSON report, such as a property getter and setter, named in line order as in LCOV." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-select2-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-select2-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-select2-mobile.svg">
+  <img src="./assets/pr-select2.svg" alt="Select2 #6476. Merged. Show the load error when a search times out, while keeping cancelled searches quiet." width="1200">
 </picture>
 </a>
 
-<a href="https://github.com/oapi-codegen/oapi-codegen/pull/2654">
+<a href="https://github.com/antonmedv/fx/pull/443">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-oapi-codegen-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-oapi-codegen-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-oapi-codegen-mobile.svg">
-  <img src="./assets/pr-oapi-codegen.svg" alt="oapi-codegen #2654. Merged. Skipped null members of nullable integer and number enums, which made code generation fail on a nil enum value." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-fx-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-fx-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-fx-mobile.svg">
+  <img src="./assets/pr-fx.svg" alt="fx #443. Merged. Write missing array elements as null so deleting one element keeps later values at their original indexes." width="1200">
 </picture>
 </a>
 
-<a href="https://github.com/gogf/gf/pull/4957">
+<a href="https://github.com/tornadoweb/tornado/pull/3837">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-goframe-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-goframe-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-goframe-mobile.svg">
-  <img src="./assets/pr-goframe.svg" alt="GoFrame #4957. Merged. Made gf gen ctrl pick the api package by import path, so an unrelated v2 import no longer makes it skip new APIs." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-tornado-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-tornado-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-tornado-mobile.svg">
+  <img src="./assets/pr-tornado.svg" alt="Tornado #3837. Merged. Decode percent-encoded usernames and passwords before the HTTP client builds the Basic authentication header." width="1200">
 </picture>
 </a>
 
-<a href="https://github.com/trentm/python-markdown2/pull/760">
+<a href="https://github.com/knadh/koanf/pull/467">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-python-markdown2-mobile-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-python-markdown2-static.svg">
-  <source media="(max-width: 600px)" srcset="./assets/pr-python-markdown2-mobile.svg">
-  <img src="./assets/pr-python-markdown2.svg" alt="python-markdown2 #760. Merged. Stopped fenced code blocks from ending early at an indented fence inside the code, such as an example in a docstring." width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/pr-koanf-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pr-koanf-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/pr-koanf-mobile.svg">
+  <img src="./assets/pr-koanf.svg" alt="koanf #467. Merged. Release the file provider lock when a config file is missing so a later watch or shutdown can proceed." width="1200">
 </picture>
 </a>
 
